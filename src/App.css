@@ -1,0 +1,81 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background-image: linear-gradient(to right, #aa4b6b, #6b6b83, #3b8d99);
+  background-size: cover;
+  min-height: 100vh;
+  width: 100vw;
+}
+
+.app-title {
+  font-size: 5vw;
+  font-family: "Brush Script MT", cursive;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #ffffff;
+}
+
+.loading {
+  text-align: center;
+  font-family: "Brush Script MT", cursive;
+  font-size: 16px;
+  color: #ddd;
+}
+
+.book-grid {
+  display: grid;
+  margin-top: 5%;
+  width: 90vw;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+}
+.book-grid.empty {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+.fav-txt {
+  font-size: 1.2rem;
+  color: #f0f0f0;
+  font-family: "Playfair Display", serif;
+}
+
+/* Tabs */
+.tab-btn {
+  padding: 10px 20px;
+  background-color: transparent;
+  color: #f0f0f0;
+  cursor: pointer;
+  border: none;
+  font-size: 1.6vw;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  border-radius: 5px 5px 0 0;
+}
+
+.tab-btn.active {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 6px;
+  color: #ffffff;
+  font-size: 2vw;
+  background-color: transparent;
+  border: none;
+  outline: none;
+}
+
+.tab-btn:hover {
+  color: #ffffff;
+  outline: none;
+}
+.fav-txt {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
